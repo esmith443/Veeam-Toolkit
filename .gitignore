@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+dist/
+
+# Release artifacts
+*.zip
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
